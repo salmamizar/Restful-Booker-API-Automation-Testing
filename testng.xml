@@ -1,0 +1,23 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Restful Booker Automation Suite">
+
+    <test name="Authentication Tests">
+        <classes>
+            <class name="com.restfulbooker.tests.AuthTests"/>
+        </classes>
+    </test>
+
+    <test name="Booking Tests">
+        <classes>
+            <class name="com.restfulbooker.tests.BookingTests"/>
+        </classes>
+    </test>
+
+    <test name="Booking E2E Tests">
+        <classes>
+            <class name="com.restfulbooker.tests.BookingE2ETest"/>
+        </classes>
+    </test>
+
+</suite>
